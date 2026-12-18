@@ -130,6 +130,13 @@ pub fn set_paused(paused: bool) {
     push_event(Event::Focus(!paused));
 }
 
+/// Wakes the game thread if it's waiting for the surface to change (e.g. while paused), so it can look at something
+/// else that changed, such as the picture's zoom.
+pub fn wake() {
+    let _s = surface();
+    SURFACE_CHANGED.notify_all();
+}
+
 /// Host side: queues an event for the window, e.g. a key press.
 pub fn push_event(event: Event) {
     lock(&EVENTS).push_back(event);
