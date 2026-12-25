@@ -1,6 +1,6 @@
 #+title: ramen
 
-This is a changed copy of [[https://github.com/viriuwu/ramen][ramen]] for gm8player, an Android app that plays GameMaker fangames. Since December 2026, the =gm8player-android= branch adds windows on Android (=src/platform/android.rs=). Please report problems with this copy to gm8player. What follows is ramen's own text.
+This is a changed copy of [[https://github.com/viriuwu/ramen][ramen]] for IWannaOpen, an Android app that plays GameMaker fangames. Since December 2026, the =iwannaopen= branch adds windows on Android (=src/platform/android.rs=). Please report problems with this copy to IWannaOpen. What follows is ramen's own text.
 
 This is a windowing library that was once meant to be pretty nice but now serves as a backbone for OpenGMK, mostly hacked together in a few weeks. I do not recommend using it for any purpose.
 

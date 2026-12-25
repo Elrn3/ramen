@@ -1,4 +1,4 @@
-//! Android backend (added by gm8player, not part of upstream ramen).
+//! Android backend (added by IWannaOpen, not part of upstream ramen).
 //!
 //! On Android the app's Java side owns the real window (a `SurfaceView`), so there is nothing to create here.
 //! Instead, the host glue code forwards the native surface, its size and the input to this module:
